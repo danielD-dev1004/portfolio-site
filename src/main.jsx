@@ -108,14 +108,14 @@ const teamMembers = [
 
 const testimonials = [
   {
-    quote: 'I was confident handling client communication, but larger technical projects required deeper engineering support. Nexora helped review requirements, prepare technical explanations, and support implementation after the project was secured.',
+    quote: 'I was confident handling client communication, but larger technical projects required deeper engineering support. Coaptex helped review requirements, prepare technical explanations, and support implementation after the project was secured.',
     name: 'Client-Facing Partner',
     company: 'Independent Consultant',
     result: 'Project acquisition support',
     details: ['Reviewed client requirements before commitment', 'Prepared clear technical talking points', 'Supported engineering delivery after approval'],
   },
   {
-    quote: 'Before working with Nexora, I usually avoided backend and cloud infrastructure projects. With their technical support, I could speak with clients more professionally while their engineers planned and executed the implementation.',
+    quote: 'Before working with Coaptex, I usually avoided backend and cloud infrastructure projects. With their technical support, I could speak with clients more professionally while their engineers planned and executed the implementation.',
     name: 'Business Development Partner',
     company: 'Remote Service Consultant',
     result: 'Technical confidence support',
@@ -129,14 +129,14 @@ const testimonials = [
     details: ['Partner handled client communication', 'Team supported technical execution', 'Maintained organized long-term collaboration'],
   },
   {
-    quote: 'As a junior developer, I could not manage the full project alone. Nexora helped me understand client requirements, set realistic timelines, and complete the technical work with senior-level guidance.',
+    quote: 'As a junior developer, I could not manage the full project alone. Coaptex helped me understand client requirements, set realistic timelines, and complete the technical work with senior-level guidance.',
     name: 'Junior Developer Partner',
     company: 'Freelance Web Projects',
     result: 'Senior technical support',
     details: ['Guided project understanding', 'Helped estimate delivery timelines', 'Improved implementation quality'],
   },
   {
-    quote: 'I had access to client opportunities, but I needed a reliable technical team behind me. Nexora supported proposal preparation, technical scoping, development, testing, and delivery so I could focus on communication and relationships.',
+    quote: 'I had access to client opportunities, but I needed a reliable technical team behind me. Coaptex supported proposal preparation, technical scoping, development, testing, and delivery so I could focus on communication and relationships.',
     name: 'Sales Partner',
     company: 'Software Project Consultant',
     result: 'Opportunity-to-delivery support',
@@ -492,7 +492,7 @@ function ContactForm({ contactVisible }) {
         method: 'POST',
         headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          _subject: 'New Nexora partnership inquiry',
+          _subject: 'New Coaptex partnership inquiry',
           _replyto: fields.email,   // reply-to = sender's address so bounces are visible
           _gotcha: honeypot,        // Formspree's native honeypot field
           ...fields,
@@ -647,8 +647,8 @@ function App() {
     <>
       <header className={`site-header${headerScrolled ? ' scrolled' : ''}`}>
         <a href="#home" className="brand">
-          <span className="brand-mark">N</span>
-          <span>Nexora</span>
+          <span className="brand-mark">C</span>
+          <span>Coaptex</span>
         </a>
 
         <nav>
@@ -745,7 +745,7 @@ function App() {
         </div>
 
         <div className="contact-bottom">
-          <span>© 2026 Nexora. Remote-first technical collaboration.</span>
+          <span>© 2026 Coaptex. Remote-first technical collaboration.</span>
           <div>
             <a href="#team">Team</a>
             <a href="#testimonials">Testimonials</a>

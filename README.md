@@ -1,4 +1,4 @@
-# Nexora Partnership Landing Page
+# Coaptex Partnership Landing Page
 
 ## Run locally
 
